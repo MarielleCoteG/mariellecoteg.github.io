@@ -1,5 +1,5 @@
 ---
-title: "Multigenerational and gender-symmetric transmission of migration behaviors in historical Quebec"
+title: "How Does Childhood Migration Impact Adult Mobility? Evidence from 17th-to-19th-Century Quebec"
 collection: publications
 category: manuscripts
 permalink: /publication/CPoS
