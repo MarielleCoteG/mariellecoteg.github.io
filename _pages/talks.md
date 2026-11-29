@@ -9,6 +9,17 @@ redirect_from:
 
 {% include base_path %}
 
+## Invited
+
+* **2027** IUSSP (Panel on Lifetime Migration)
+* **2026** Oxford (Graduate Seminar in Economic and Social History), Cambridge (Economic and Social History Workshop)
+* **2025** Lund (Economic Demography), University of Southern Denmark (HEDG & CPop), LSE (Graduate Economic History Seminar)
+* **2024** MPIDR (Social Demography), INED (History and Populations)
+* **2023** Université de Montréal (Demography), American-Canadian Genealogical Association
+* **2021** Quebec Genealogical e-Society
+* **2020** Quebec Family History Society
+* **2019** Higher Education Council of Quebec
+
 ## Contributed
 
 * **2027** Population Association of America
@@ -20,16 +31,5 @@ redirect_from:
 * **2020** American Name Society x 3
 * **2018** Acfas
 
-
-## Invited
-
-* **2027** IUSSP Panel on Lifetime Migration
-* **2026** Princeton, Oxford, Cambridge
-* **2025** Lund University, University of Southern Denmark, London School of Economics
-* **2024** Max Planck Institute for Demographic Research, Institut national d'études démographiques (INED)
-* **2023** Université de Montréal, American-Canadian Genealogical Association
-* **2021** Quebec Genealogical e-Society
-* **2020** Quebec Family History Society
-* **2019** Higher Education Council of Quebec
 
 See a detailed list in my <a href="https://mariellecoteg.github.io/files/Cote-Gendreau_CV.pdf" target="_blank">CV</a>.

@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "contrast" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Marielle Côté-Gendreau"
 title_separator          : "-"
 name                     : &name "Marielle Côté-Gendreau"
@@ -23,7 +23,7 @@ repository               : "https://github.com/MarielleCoteG"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "2026-09-03_Marielle Cote-Gendreau_Loic Bourniquel (15).jpg"
+  avatar           : "Cote-Gendreau_by_Loic_Bourniquel_xx.jpg"
   name             : "Marielle Côté-Gendreau"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral Research Fellow"
