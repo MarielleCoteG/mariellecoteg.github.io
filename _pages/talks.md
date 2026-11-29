@@ -32,4 +32,4 @@ redirect_from:
 * **2020** Quebec Family History Society
 * **2019** Higher Education Council of Quebec
 
-See a detailed list in my <a href="https://mariellecotegendreau.github.io/files/Cote-Gendreau_CV.pdf" target="_blank">CV</a>.
+See a detailed list in my <a href="https://mariellecoteg.github.io/files/Cote-Gendreau_CV.pdf" target="_blank">CV</a>.

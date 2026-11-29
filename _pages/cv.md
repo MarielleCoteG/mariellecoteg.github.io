@@ -14,4 +14,4 @@ redirect_from:
 * M.A. in Demography, Princeton University, 2023
 * B.A. in Linguistics (minors in Statistics and Computer Science), McGill University, 2020
 
-See my full CV <a href="https://mariellecotegendreau.github.io/files/Cote-Gendreau_CV.pdf" target="_blank">here</a>.
+See my full CV <a href="https://mariellecoteg.github.io/files/Cote-Gendreau_CV.pdf" target="_blank">here</a>.
