@@ -1,13 +1,13 @@
 ---
 title: "How Does Childhood Migration Impact Adult Mobility? Evidence from 17th-to-19th-Century Quebec"
 collection: publications
-category: manuscripts
+category: journal
 permalink: /publication/CPoS
-excerpt: ''
+excerpt: 'In press.'
 date: 2026-12-01
 venue: 'Comparative Population Studies'
 slidesurl: 
-paperurl: ''
+paperurl: 
 bibtexurl: 
 citation: 
 codeurl: 'https://github.com/MarielleCoteG/childhood_migration'

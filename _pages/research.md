@@ -30,6 +30,12 @@ The RPQA, which targets the European-descended inhabitants of French Canada, fol
 
 **I find that the migration histories of parents and grandparents have long-lasting consequences on individuals' propensity to migrate, uncovering a new and important axis of variation underpinning migration decisions. Moreover, the genealogical backgrounds of husbands and wives are equally predictive of their joint migration choices, suggesting a substantial contribution of women to migration decision in preindustrial contexts.**
 
+## Migration and the life course
+
+Research has shown a population-level association between migration experience in childhood and migration likelihood in adulthood, with a positive age gradient. This has given rise to the intuitive but unproven hypothesis that the underlying mechanism is learning. But what if the association is fully explained by family selection -- the fact that different families embark on different migration journeys, with children of different ages? I examine this puzzle in the context of historical Quebec, taking advantage of exhaustive kinship networks to compare siblings in their likelihood to become adult migrants based on age-specific childhood experiences.
+
+**The results suggest that children who migrated at older ages are, in fact, less likely to migrate as adults than their siblings who migrated at younger ages or did not migrate.** This suprising finding raises two key points. First, family selection is a plausible alternative explanation to life-course interdependencies in migration behaviors. Second, the complete reversal of the association suggests that, in a context of rapid population growth, siblings migrating at older ages may find themselves in the best position to succeed in their new place of residence. This study is in press in <a href="https://mariellecoteg.github.io/publication/CPoS">Comparative Population Studies</a>.
+
 ## Migration and the local context
 
 <figure style="float: left; width: 400px; margin: 1em 1em 0em 0em;">
@@ -41,7 +47,8 @@ The Industrial Revolution transformed the landscape of opportunities, shaping im
 
 The digitization and codification of census records offer new insights into this old question. This strand of my research studies the migration decisions of Canadian-born individuals in the context of their origin communities. I link census records from Canada and the United States in the late 19th century, building a large sample of international migrants, internal migrants and nonmigrants. I then consider their choices within their local context, taking advantage of rich agricultural and manufacturing data.
 
-**Combining data from different countries, localities and time periods can help us understand how the interplay of individual and local attributes shaped migration flows out of rural communities in the late 19th century.** Methodological considerations of linking census records across countries and languages as well as preliminary results, which show higher migration out of less prosperous agrarian communities, is published (in French) in <a href="https://doi.org/10.7202/1116246ar" target="_blank">Recherches sociographiques</a>.
+**Combining data from different countries, localities and time periods can help us understand how the interplay of individual and local attributes shaped migration flows out of rural communities in the late 19th century.** Methodological considerations of linking census records across countries and languages as well as preliminary results, which show higher migration out of less prosperous agrarian communities, are <a href="https://mariellecoteg.github.io/publication/RS" target="_blank">published</a> (in French) in <a href="https://doi.org/10.7202/1116246ar" target="_blank">Recherches sociographiques</a>. An English translation can be found <a href="https://mariellecoteg.github.io/files/Cote-Gendreau_Dissertation.pdf#page=162" target="_blank">here</a>.
+
 
 ## Other research
 
@@ -50,6 +57,6 @@ The digitization and codification of census records offer new insights into this
   <figcaption>Predicted probabilities of infant mortality by maternal education, metropolitan residence and race, 2011–2015.</figcaption>
 </figure>
 
-Along with my colleague Katie Donnelly Moran, I have also published <a href="https://doi.org/10.3389/fpubh.2022.995585" target="_blank">work on racial and geographic disparities in infant mortality in the United States</a>. In this paper, we investigated heterogeneity in maternal educational gradients of infant mortality by geographic residence both within and between races. Although there is a slight but constant metropolitan advantage for white mothers, we observed a flattening of the educational gradient for nonmetropolitan black women such that nonmetropolitan mothers fare better than their metropolitan counterparts at low levels of education but worse at high levels of education.
+Along with my colleague Katie Donnelly Moran, I have also published <a href="https://mariellecoteg.github.io/publication/frontiers" target="_blank">work on racial and geographic disparities in infant mortality in the United States</a>. In <a href="https://doi.org/10.3389/fpubh.2022.995585" target="_blank">this paper</a>, we investigated heterogeneity in maternal educational gradients of infant mortality by geographic residence both within and between races. Although there is a slight but constant metropolitan advantage for white mothers, we observed a flattening of the educational gradient for nonmetropolitan black women such that nonmetropolitan mothers fare better than their metropolitan counterparts at low levels of education but worse at high levels of education.
 
 **Black infants benefit less from maternal education than white infants, pointing to difficulties accessing the health benefits of education among some black communities.**

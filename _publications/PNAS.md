@@ -1,7 +1,7 @@
 ---
 title: "Multigenerational and gender-symmetric transmission of migration behaviors in historical Quebec"
 collection: publications
-category: manuscripts
+category: journal
 permalink: /publication/PNAS
 excerpt: ''
 date: 2026-03-26

@@ -1,7 +1,7 @@
 ---
 title: "Geographic heterogeneity in Black-white infant mortality disparities"
 collection: publications
-category: manuscripts
+category: journal
 permalink: /publication/frontiers
 excerpt: ''
 date: 2022-11-3

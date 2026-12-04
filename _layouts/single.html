@@ -36,6 +36,8 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.category == 'progress' %}
+          <p></p>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -50,8 +52,10 @@ layout: default
         {% include /components/citations.html
             citation=page.citation
             paperurl=page.paperurl
+            codeurl=page.codeurl
             slidesurl=page.slidesurl
             bibtexurl=page.bibtexurl
+            englishurl=page.englishurl
         %}         
 
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}

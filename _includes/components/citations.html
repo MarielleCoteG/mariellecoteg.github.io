@@ -5,10 +5,10 @@ Recommended citation: {{ include.citation }}<br />
 <!-- Create the variable so it exists in the event there is no citation -->
 {% assign block = "" %}
 {% if include.paperurl %}
-{% capture block %}{{ block }}<a href="{{ include.paperurl }}">See Paper</a> | {% endcapture %}
+{% capture block %}{{ block }}<a href="{{ include.paperurl }}">Link to Paper</a> | {% endcapture %}
 {% endif %}
 {% if include.codeurl %}
-{% capture block %}{{ block }}<a href="{{ include.codeurl }}">See Code</a> | {% endcapture %}
+{% capture block %}{{ block }}<a href="{{ include.codeurl }}">Link to Code</a> | {% endcapture %}
 {% endif %}
 {% if include.slidesurl %}
 {% capture block %}{{ block }}<a href="{{ include.slidesurl }}">Download Slides</a> | {% endcapture %}

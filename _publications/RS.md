@@ -1,7 +1,7 @@
 ---
 title: "Migrations canadiennes-françaises au 19e siècle: un exemple de jumelage censitaire transnational [French-Canadian migrations in the nineteenth century: An example of transnational census linking]"
 collection: publications
-category: manuscripts
+category: journal
 permalink: /publication/RS
 excerpt: ''
 date: 2024-10-10
