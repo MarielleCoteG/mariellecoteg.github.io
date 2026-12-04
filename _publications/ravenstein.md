@@ -6,7 +6,7 @@ permalink: /publication/Ravenstein
 excerpt: 
 date: 2025-09-12
 venue: Presented at the European Society of Historical Demography
-slidesurl: 'https://github.com/MarielleCoteG/files/ESHD2025_MCG-Slides.pdf'
+slidesurl: 'https://mariellecoteg.github.io/files/ESHD2025_MCG-Slides.pdf'
 paperurl: 
 bibtexurl: 
 citation: 
