@@ -3,7 +3,7 @@ title: "How Does Childhood Migration Impact Adult Mobility? Evidence from 17th-t
 collection: publications
 category: journal
 permalink: /publication/CPoS
-excerpt: 
+excerpt: ''
 date: 2026-12-01
 venue: 'Comparative Population Studies'
 slidesurl: 
